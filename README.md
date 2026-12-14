@@ -171,14 +171,6 @@ Enterprise-oriented data processing, warehousing, and reporting solutions.
 
 <img width="75%" src="https://streak-stats.demolab.com?user=ismael2314&theme=github-dark-blue&hide_border=true" />
 
-### 📅 Contribution Activity
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ismael2314&theme=github-dark&hide_border=true&area=true" />
-
-### 🏆 GitHub Achievements
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=ismael2314&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" />
-
 ### 📋 Profile Summary
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ismael2314&theme=github_dark" />
