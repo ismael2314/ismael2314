@@ -1,149 +1,229 @@
-<div align="center">
-  
-# <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"> Hi there, I'm Ismael!
+ <div align="center">
 
-Welcome to my GitHub profile! I'm passionate about Software Development and Web development. I enjoy building web applications, tools, and libraries.
+# 👋 Hi, I'm Ismael, 😁
 
-</div>
+### Software Engineer | Web Developer | Data Engineer | BI & Automation
 
----
+I design, develop, and automate technology solutions across software engineering, web development, data engineering, and business intelligence.
 
-## 📋 About Me
+From building full-stack applications and backend APIs to engineering enterprise data pipelines, developing analytical dashboards, and automating business workflows, I enjoy turning complex problems into practical, reliable solutions.
 
-<div align="center">
-  
-| 🔭 **Currently Working On** | 🌱 **Currently Learning** | 💡 **Interested In** |
-|:---------------------------:|:-------------------------:|:--------------------:|
-| OTCApiMicorServiceMoH | GODot | ML, Data Science |
-| | | Python Development |
-| | | Game Development |
+**Building software. Engineering data. Connecting systems. Automating processes.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ismael2314)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismael-yusuf/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2E8B57?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ismaelyusuf.netlify.app)
 
 </div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👨‍💻 About Me
 
-<div align="center">
+I'm a Software and Analytics Engineer with a professional background in banking technology and business intelligence.
 
-### 💻 Programming Languages
+My work combines software development, database engineering, data analytics, and workflow automation.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+I enjoy building complete solutions, from designing application architecture and developing APIs to managing data pipelines and delivering insights through reporting systems.
+
+### 💻 Software & Web Development
+
+- Building full-stack web applications and business systems.
+- Developing REST APIs and backend services.
+- Creating responsive frontend applications.
+- Developing internal tools and business-focused software.
+- Working with React, Node.js, C#, ASP.NET Core, and Python.
+
+### 🗄️ Data Engineering
+
+- Designing and developing ETL/ELT pipelines.
+- Building and maintaining enterprise data warehouses.
+- Developing complex SQL procedures and optimizing database performance.
+- Implementing data integration, validation, logging, and error management.
+- Working with SQL Server, SSIS, and data processing systems.
+
+### 📊 Business Intelligence & Analytics
+
+- Developing management dashboards and reporting systems.
+- Transforming business data into actionable insights.
+- Automating report generation and distribution.
+- Building reporting solutions with Power BI, Metabase, Grafana, and Seal Report.
+
+### ⚙️ Automation & Integration
+
+- Automating repetitive business processes.
+- Developing scheduled data processing and reporting workflows.
+- Integrating applications and services through APIs.
+- Building workflow automation solutions with n8n.
+
+### 🌱 Currently Exploring
+
+- dbt and Apache Airflow.
+- Microsoft Azure Data Factory and Azure data services.
+- Modern data architecture and cloud technologies.
+- Advanced software architecture and DevOps practices.
+
+---
+
+## 🚀 Featured Projects
+
+Projects that demonstrate my approach to solving real-world engineering problems.
+
+### 1. Docky — SSIS Explorer
+
+[![Docky](https://img.shields.io/badge/Explore-Docky-2563EB?style=for-the-badge&logo=github)](https://github.com/ismael2314/docky-SSISExplorer)
+
+An interactive tool for exploring, visualizing, and understanding SQL Server Integration Services (SSIS) packages.
+
+**Highlights:**
+- SSIS package and control-flow exploration.
+- Data-flow visualization and column mappings.
+- Package dependencies and hierarchy exploration.
+- SQL Server Agent job inspection.
+- Interactive dashboard for package analysis.
+
+**Stack:** React, TypeScript, Node.js, Express, SQL Server, SSIS.
+
+[View Repository →](https://github.com/ismael2314/docky-SSISExplorer)
+
+### 2. ResumeRadar — CV Analysis & Job Matching
+
+An automation-focused project concept that uses a Telegram bot and workflow automation to analyze CVs and provide relevant career insights.
+
+**Planned capabilities:**
+- CV submission through Telegram.
+- Automated CV analysis.
+- Suggested job titles and matching scores.
+- Skills and keyword extraction.
+- Job recommendation workflows.
+
+**Stack:** n8n, Telegram Bot API, AI integration.
+
+### 3. Data Engineering & BI Solutions
+
+Enterprise-oriented data processing, warehousing, and reporting solutions.
+
+**Areas of focus:**
+- ETL/ELT pipeline development.
+- Large-scale SQL Server data processing.
+- Data warehouse design and optimization.
+- Automated reporting and dashboard delivery.
+- Business data validation and transformation.
+
+---
+
+## 🛠️ Technology Stack
+
+### 💻 Frontend Development
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### 🌐 Web Technologies
+### ⚙️ Backend & Software Development
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![ASP.NET Web API](https://img.shields.io/badge/ASP.NET_Web_API-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET API](https://img.shields.io/badge/ASP.NET_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Razor](https://img.shields.io/badge/Razor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-### 🗄️ Databases
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
+### 🗄️ Data Engineering & Databases
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### 🔧 Tools & Frameworks
+![ETL](https://img.shields.io/badge/ETL%2FELT-0078D4?style=for-the-badge)
+![Data Warehousing](https://img.shields.io/badge/Data_Warehousing-34495E?style=for-the-badge)
 
+### 📊 Business Intelligence & Analytics
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Seal Report](https://img.shields.io/badge/Seal_Report-555555?style=for-the-badge)
+
+### 🔧 Automation & Developer Tools
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
-
-</div>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
 
 ---
 
-## 📊 GitHub Analytics
+# 📊 GitHub Performance & Analytics
 
 <div align="center">
 
-### 📈 Stats Overview
+### 📈 GitHub Statistics
 
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=ismael2314&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ismael2314&theme=dark&layout=compact&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=ismael2314&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ismael2314&layout=compact&theme=github_dark&hide_border=true&langs_count=10" />
 
 ### 🔥 Contribution Streak
 
-<table>
-  <tr>
-    <td>
-      <img src="https://streak-stats.demolab.com?user=ismael2314&theme=dark&hide_border=true&background=0d1117" alt="GitHub Streak" />
-    </td>
-    <td align="center">
-      <img src="https://komarev.com/ghpvc/?username=ismael2314&color=blue&style=flat-square&label=Profile+Views" alt="Profile Views" />
-      <br/><br/>
-      <img src="https://img.shields.io/github/followers/ismael2314?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
-      <img src="https://img.shields.io/github/stars/ismael2314?label=Total%20Stars&style=for-the-badge&color=yellow" alt="Stars" />
-    </td>
-  </tr>
-</table>
+<img width="75%" src="https://streak-stats.demolab.com?user=ismael2314&theme=github-dark-blue&hide_border=true" />
 
-### 📅 Activity Graph
+### 📅 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ismael2314&theme=github-dark&hide_border=true&bg_color=0d1117" width="100%" alt="Activity Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ismael2314&theme=github-dark&hide_border=true&area=true" />
 
-### 🏆 Achievements
+### 🏆 GitHub Achievements
 
-<img src="https://github-profile-trophy.vercel.app/?username=ismael2314&theme=onedark&no-frame=true&row=2&column=4" alt="Trophies" />
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=ismael2314&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" />
 
-### 📋 Detailed Summary
+### 📋 Profile Summary
 
-<table>
-  <tr>
-    <td colspan="3" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ismael2314&theme=github_dark" alt="Profile Details" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ismael2314&theme=github_dark" alt="Repos per Language" />
-    </td>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ismael2314&theme=github_dark" alt="Most Commit Language" />
-    </td>
-    <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ismael2314&theme=github_dark" alt="Stats" />
-    </td>
-  </tr>
-</table>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ismael2314&theme=github_dark" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ismael2314&theme=github_dark" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ismael2314&theme=github_dark" />
+
+### 👀 Profile Reach
+
+![Profile Views](https://komarev.com/ghpvc/?username=ismael2314&color=blue&style=for-the-badge&label=PROFILE+VIEWS)
+
+![Followers](https://img.shields.io/github/followers/ismael2314?style=for-the-badge&logo=github&label=FOLLOWERS)
+![Stars](https://img.shields.io/github/stars/ismael2314?style=for-the-badge&logo=github&label=TOTAL+STARS)
 
 </div>
 
 ---
 
-## 📫 Connect With Me
+## 🎯 Areas of Interest
 
-<div align="center">
-  
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ismael2314)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/ismael-yusuf/])
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/ismael2314)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yismael198@gmail.com)
-
-</div>
+- Software Architecture & Application Development
+- Full-Stack Web Development
+- Enterprise Data Engineering
+- Data Warehousing & Database Optimization
+- Business Intelligence & Analytics
+- Workflow Automation & System Integration
+- Artificial Intelligence & Machine Learning
+- Cloud Computing & DevOps
 
 ---
 
-<div align="center">
-  
-### ⭐ Thanks for visiting! ⭐
+## 📫 Let's Connect
 
-*Feel free to explore my repositories and reach out if you have any questions or would like to collaborate!*
+I'm always interested in exchanging ideas, exploring interesting engineering challenges, and collaborating on meaningful technology projects.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ismael2314)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismael-yusuf/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2E8B57?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ismaelyusuf.netlify.app)
+
+---
+
+### ⭐ Building Software | Engineering Data | Creating Solutions
+
+*Thanks for visiting my GitHub profile!*
 
 </div>
